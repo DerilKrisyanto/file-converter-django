@@ -1,5 +1,7 @@
 ![Django](https://img.shields.io/badge/Django-5.2-green)
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
+![LibreOffice](https://img.shields.io/badge/Python-3.10-red)
+![Poppler](https://img.shields.io/badge/Python-3.10-grey)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 # 🚀 File Converter Django
