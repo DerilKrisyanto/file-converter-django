@@ -1,3 +1,7 @@
+![Django](https://img.shields.io/badge/Django-5.2-green)
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 # 🚀 File Converter Django
 A powerful web-based file converter built with Django that supports multiple document and image conversions using LibreOffice, Poppler, and Python-based processing libraries.
 
