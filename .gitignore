@@ -1,0 +1,120 @@
+# ===============================
+# PYTHON
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Byte-compiled / optimized
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===============================
+# DJANGO
+# ===============================
+*.log
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+media/
+staticfiles/
+
+# ===============================
+# VIRTUAL ENVIRONMENT
+# ===============================
+venv/
+ENV/
+env/
+.venv/
+
+# ===============================
+# ENV FILES
+# ===============================
+.env
+.env.*
+*.env
+
+# ===============================
+# IDE / EDITOR
+# ===============================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ===============================
+# OS FILES
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# FILE CONVERTER TEMP FILES
+# ===============================
+media/file_converter/
+*.tmp
+*.bak
+
+# LibreOffice lock files
+.~lock.*
+*.lock
+
+# ===============================
+# POPPLER / LIBREOFFICE
+# ===============================
+*.dll
+*.exe
+
+# ===============================
+# CACHE
+# ===============================
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ===============================
+# NODE (if later added)
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================
+# COVERAGE
+# ===============================
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# ===============================
+# MAC
+# ===============================
+.AppleDouble
+.LSOverride
+
+# ===============================
+# WINDOWS
+# ===============================
+ehthumbs.db

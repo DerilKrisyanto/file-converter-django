@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}File Converter{% endblock %}
+
+{% block content %}
+
+
+<main class="hero">
+    <div class="app-container">
+
+        <h2 class="hero-title">File Converter</h2>
+
+        <div class="card">
+
+            <!-- IDLE -->
+            <div class="state state-idle active">
+                <div class="yt-form">
+
+                    <select id="conversionType" class="form-select mb-3">
+                        <option value="">Select Conversion</option>
+                        <option value="jpg_to_pdf">JPG to PDF</option>
+                        <option value="word_to_pdf">Word to PDF</option>
+                        <option value="excel_to_pdf">Excel to PDF</option>
+                        <option value="ppt_to_pdf">PowerPoint to PDF</option>
+                        <option value="pdf_to_jpg">PDF to JPG</option>
+                        <option value="pdf_to_word">PDF to Word</option>
+                        <option value="pdf_to_excel">PDF to Excel</option>
+                        <option value="pdf_to_ppt">PDF to PowerPoint</option>
+                    </select>
+
+                    <div class="dropzone" id="dropzone">
+                        <div class="icon">📄</div>
+                        <p class="hero-subtitle">Drag & drop file here</p>
+                        <span class="hero-subtitle">or click to browse</span>
+                        <input type="file" id="fileInput" hidden>
+                    </div>
+
+                    <!-- 🔥 Tombol Convert (hidden default) -->
+                    <button class="btn primary w-100 mt-3"
+                            id="convertBtn"
+                            style="display:none;">
+                        Convert Now
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- PROCESSING -->
+            <div class="state state-processing">
+                <div class="loader"></div>
+                <p>Converting document...</p>
+            </div>
+
+            <!-- RESULT -->
+            <div class="state state-result">
+                <p id="resultFileName"></p>
+                <button class="btn primary" id="downloadBtn">Download</button>
+                <button class="btn ghost" id="processAnother">Process Another</button>
+            </div>
+
+        </div>
+
+    </div>
+</main>
+
+{% endblock %}
+
+{% block page_scripts %}
+<script src="{% static 'file_converter.js' %}"></script>
+
+{% endblock %}
